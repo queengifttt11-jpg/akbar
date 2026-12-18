@@ -196,6 +196,6 @@ hugBtn.addEventListener("click",()=>{
 
     }
 
-    alert("Makasih ya sayang...Aku bakal berusaha jadi lebih baik🤍");
+    alert("Makasih ya sayang...Mas bakal berusaha jadi lebih baik🤍");
 
 });
